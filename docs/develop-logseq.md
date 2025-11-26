@@ -24,6 +24,8 @@ yarn watch
 
 Then open the browser <http://localhost:3001>.
 
+**Note:** The development server automatically handles MIME types correctly for `.mjs` files. If you encounter blank pages or module loading errors, ensure the dev server is running (it starts automatically with `yarn watch`).
+
 ### REPL setup
 
 #### VSCode + Calva

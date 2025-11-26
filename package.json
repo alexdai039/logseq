@@ -35,7 +35,8 @@
         "typescript": "^4.4.3"
     },
     "scripts": {
-        "watch": "run-p gulp:watch cljs:watch",
+        "dev-server": "node scripts/dev-server.js",
+        "watch": "run-p gulp:watch cljs:watch dev-server",
         "electron-watch": "run-p gulp:watch cljs:electron-watch",
         "app-watch": "run-p gulp:watch cljs:app-watch",
         "release": "run-s gulp:build cljs:release",

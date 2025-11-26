@@ -44,6 +44,7 @@
      "))
 
 (defn start []
+  (js/console.log "Logseq app is starting...") ;; TODO: remove this
   (when config/dev?
     (md/start!))
   (when-let [node (.getElementById js/document "root")]
